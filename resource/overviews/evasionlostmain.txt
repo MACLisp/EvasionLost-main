@@ -1,0 +1,8 @@
+evasionlostmain
+{
+	material materials/overviews/evasionlostmain.vmat
+	pos_x -4480
+	pos_y 2816
+	scale 6.750
+}
+

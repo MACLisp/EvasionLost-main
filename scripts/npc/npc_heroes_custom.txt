@@ -1,0 +1,546 @@
+"DOTAHeroes"
+{
+	//=================================================================================================================
+	// HERO: DawnBreaker
+	//=================================================================================================================
+	"npc_dota_hero_dawnbreaker"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"250"
+		"AttackDamageMax"		"250"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"400"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"					"leech_seed"		// Ability 1
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Axe
+	//=================================================================================================================
+	"npc_dota_hero_axe"
+	{
+
+        "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"50"
+		"AttackDamageMax"		"50"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"100"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+	
+		"Ability1"		""		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+
+	//=================================================================================================================
+	// HERO: Dragon Knight
+	//=================================================================================================================
+	"npc_dota_hero_dragon_knight"
+	{   
+	    
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"50"
+		"AttackDamageMax"		"50"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"100"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		""		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Alchemist
+	//=================================================================================================================
+	"npc_dota_hero_alchemist"
+	{
+	    
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"50"
+		"AttackDamageMax"		"50"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"100"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		""		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Leshrac
+	//=================================================================================================================
+	"npc_dota_hero_leshrac"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"		"100"
+		"AttackDamageMax"		"100"
+		"AttackRange"		"200"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_INTELLECT"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"350"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"leshrac_split_earth"		
+		"Ability2"		"leshrac_pulse_nova"
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Zeus
+	//=================================================================================================================
+	"npc_dota_hero_zuus"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"		"100"
+		"AttackDamageMax"		"100"
+		"AttackRange"		"200"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_INTELLECT"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"350"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"zuus_heavenly_jump"		
+		"Ability2"		"zuus_lightning_bolt"
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Gyrocopter
+	//=================================================================================================================
+	"npc_dota_hero_gyrocopter"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"		"100"
+		"AttackDamageMax"		"100"
+		"AttackRange"		"200"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_AGILITY"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"350"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"gyrocopter_flak_cannon"		
+		"Ability2"		"gyrocopter_homing_missile"
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Tiny
+	//=================================================================================================================
+	"npc_dota_hero_tiny"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"100"
+		"AttackDamageMax"		"200"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"350"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"tiny_tree_grab"		
+		"Ability2"		"pudge_flesh_heap"
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Elder Titan
+	//=================================================================================================================
+	"npc_dota_hero_elder_titan"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"100"
+		"AttackDamageMax"		"200"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"350"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"elder_titan_earth_splitter"		
+		"Ability2"		"pudge_flesh_heap"
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Magnus
+	//=================================================================================================================
+	"npc_dota_hero_magnataur"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"100"
+		"AttackDamageMax"		"200"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_ALL"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"350"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"magnataur_shockwave"		
+		"Ability2"		"pudge_flesh_heap"
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Void Spirit
+	//=================================================================================================================
+	"npc_dota_hero_void_spirit"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"300"
+		"AttackDamageMax"		"300"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_ALL"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"700"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+		"Ability1"		"void_spirit_dissimilate"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Spectre
+	//=================================================================================================================
+	"npc_dota_hero_spectre"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"300"
+		"AttackDamageMax"		"300"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_AGILITY"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"700"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"spectre_shadow_step"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Phantom Assassin
+	//=================================================================================================================
+	"npc_dota_hero_phantom_assassin"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"300"
+		"AttackDamageMax"		"300"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_AGILITY"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"700"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"phantom_assassin_phantom_strike"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Wraith King
+	//=================================================================================================================
+	"npc_dota_hero_skeleton_king"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"700"
+		"AttackDamageMax"		"700"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"1000"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"skeleton_king_reincarnation"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Morphling
+	//=================================================================================================================
+	"npc_dota_hero_morphling"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"		"700"
+		"AttackDamageMax"		"700"
+		"AttackRange"		"200"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_AGILITY"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"1000"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"morphling_adaptive_strike_agi"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Oracle
+	//=================================================================================================================
+	"npc_dota_hero_oracle"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"		"700"
+		"AttackDamageMax"		"700"
+		"AttackRange"		"200"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_INTELLECT"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"1000"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+		
+		"Ability1"		"oracle_fortunes_end"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Chen
+	//=================================================================================================================
+	"npc_dota_hero_chen"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin"		"250"
+		"AttackDamageMax"		"250"
+		"AttackRange"		"200"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_INTELLECT"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"400"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"leech_seed"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+	//=================================================================================================================
+	// HERO: Treant Protector
+	//=================================================================================================================
+	"npc_dota_hero_treant"
+	{
+	    "ArmorPhysical"		"0"
+		"AttackCapabilities"		"DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin"		"250"
+		"AttackDamageMax"		"250"
+		"AttackRange"		"100"
+		"AttributePrimary"		"DOTA_ATTRIBUTE_STRENGTH"
+		"AttributeBaseStrength"		"0"
+		"AttributeStrengthGain"		"0"
+		"AttributeBaseAgility"		"0"
+		"AttributeAgilityGain"		"0"
+		"AttributeBaseIntelligence"		"0"
+		"AttributeIntelligenceGain"		"0"
+		"StatusHealth"		"400"
+		"StatusHealthRegen"		"0"
+		"MovementSpeed"		"300"
+
+		"Ability1"		"leech_seed"		
+		"Ability2"		""
+		"Ability3"		""
+		"Ability4"		""
+		"Ability5"		""
+		"Ability6"		""
+		"Ability7"		""
+		
+	}
+}

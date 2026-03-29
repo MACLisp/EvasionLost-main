@@ -1,0 +1,23 @@
+// Dota Heroes File
+"DOTAAbilities"
+{
+	"Version"		"1"
+
+"leech_seed"
+{
+	"BaseClass"              "ability_lua"
+	"ScriptFile"             "abilities/leech_seed"
+	"AbilityBehavior"        "DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+	"AbilityManaCost" "50"
+	"AbilityCooldown"    "15.0"
+	"AbilityValues"
+	{
+	"heal"  "100 200 300 350"
+	"duration" "20"
+	"radius" "500"
+	"hp_regen" "10 20 30 50"
+
+	}
+	}
+	}
+
